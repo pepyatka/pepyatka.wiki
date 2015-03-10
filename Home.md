@@ -11,4 +11,6 @@ List of links:
 
 1. [A PiratePad](http://piratepad.net/kT84sl0A0T) with current activities.
 
+1. [List of high-level tasks](http://friendfeed.com/save-our-snobs/1b76bb35/epicmonkey-newfrf_technical) by Dima.
+
 The rest shall be in Russian, so feel free to ask if you're not Russian-speaking.
