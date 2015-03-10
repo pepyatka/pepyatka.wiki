@@ -1,6 +1,6 @@
 Welcome to Pepyatka, this page is a non-technical starter, and an index.
 
-What do we have here is a project on urgent migration from FriendFeed. 
+What we have here is a project on urgent migration from FriendFeed. 
 Everything needs to be done before April 1st, so that people can migrate before the service shuts down.
 
 List of links:
